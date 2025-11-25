@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0a0a0f 0%, #1a1a26 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #e5e7eb;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #a78bfa;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #6d28d9;
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+/* Cards */
+.card {
+    background: #13131a;
+    border-radius: 18px;
+    padding: 25px;
+    border: 1px solid rgba(167, 139, 250, 0.15);
+    box-shadow: 0 0 20px rgba(109, 40, 217, 0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 0 35px rgba(167, 139, 250, 0.4);
+}
+
+h2 {
+    color: #c084fc;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #8b5cf6;
+    padding-bottom: 10px;
+    text-shadow: 0 0 8px #8b5cf6;
+}
+
+/* Formulário */
+.product-form {
+    display: grid;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.form-group label {
+    font-weight: 600;
+}
+
+input {
+    padding: 12px;
+    background: #0f0f17;
+    border: 2px solid #2a2a3a;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #e5e7eb;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #8b5cf6;
+    box-shadow: 0 0 10px #8b5cf6;
+}
+
+/* Botões */
+.btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #6d28d9, #4c1d95);
+    color: white;
+    box-shadow: 0 0 10px rgba(139, 92, 246, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(167, 139, 250, 0.7);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #065f46, #047857);
+    color: white;
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #b45309, #92400e);
+    color: white;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #991b1b, #7f1d1d);
+    color: white;
+}
+
+/* Lista de Produtos */
+.product-list {
+    display: grid;
+    gap: 15px;
+}
+
+.product-item {
+    background: #1a1a24;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(139, 92, 246, 0.12);
+    transition: 0.3s;
+}
+
+.product-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.25);
+}
+
+.product-name {
+    font-weight: 700;
+    color: #e5e7eb;
+}
+
+.product-details {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+/* Carrinho */
+.cart-item {
+    background: #1a1a24;
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid rgba(139, 92, 246, 0.15);
+}
+
+.cart-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-item-name {
+    font-weight: 600;
+}
+
+.quantity-btn {
+    width: 28px;
+    height: 28px;
+    border: none;
+    background: #6d28d9;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.quantity-btn:hover {
+    background: #8b5cf6;
+    box-shadow: 0 0 10px #8b5cf6;
+}
+
+.quantity-display {
+    min-width: 30px;
+    text-align: center;
+    font-weight: 700;
+    color: #e5e7eb;
+}
+
+/* Total do Carrinho */
+.cart-total {
+    background: linear-gradient(135deg, #4c1d95 0%, #6d28d9 100%);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+}
+
+.total-value {
+    font-size: 34px;
+    font-weight: 800;
+    text-shadow: 0 0 10px #c084fc;
+}
+
+.empty-message {
+    text-align: center;
+    color: #9ca3af;
+    padding: 40px;
+    font-style: italic;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+}
